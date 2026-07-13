@@ -11,103 +11,109 @@
   <link rel="stylesheet" href="style.css" </head>
 
 <body class="page">
-  <h1 class="title">Выбери свой продукт</h1>
+  <main class="catalog"></main>
+    <div class="container catalog__container">
+      <h1 class="catalog__title">Выбери свой продукт</h1>
+        <ul class="products clear-list">
+          <li class="products__item card">
+            <img class="card__image" src ="images/muss.jpg" alt="Увлажняющий мусс" width="290" height="245" />
+            <span class="card__category">для нормальной кожи</span>
+            <h2 class="card__name">Увлажняющий мусс </h2>
+            <p class="card__description">Глубоко увлажняет кожу лица, оставляя её мягкой и гладкой.</p>
+            <div class="card__compound compound">
+              <span class="compound__name">Состав:</span>
+              <ul class="compound__list">
+                <li>активные натуральные комплексы</li>
+                <li>витамины С, А, РР, В И</li>
+                <li>солнцезащитные компоненты</li>
+              </ul>
+            </div> 
+            <div class="card__price">
+              <b class="price">Цена:</b>
+            <span class="price-number">2750 &#8381;</span>
+            </div>
+          </li>
 
-  <ul class="products-list">
 
-    <li class="product-card">
-      <img class="photo" src ="images/muss.jpg" alt="Увлажняющий мусс" width="290" height="235" />
-      <p class="skin">ДЛЯ НОРМАЛЬНОЙ КОЖИ</p>
-      <h2 class="name">Увлажняющий мусс</h2>
-      <p class="description">Глубоко увлажняет кожу лица, оставляя её мягкой и гладкой.</p>
-      <div class="compound">Состав:
-        <ul class="compound">
-          <li>активные натуральные комплексы</li>
-          <li>витамины С, А, РР, В И</li>
-          <li>солнцезащитные компоненты</li>
+          <li class="products__item card">
+            <img class="card__image" src="images/mask.jpg" alt="Увлажняющая маска" width="290" height="235" />
+            <span class="card__category">для нормальной кожи</span>
+            <h2 class="card__name">Увлажняющая маска</h2>
+            <p class="card__description">Способствует удерживанию влаги в верхних слоях кожи.</p>
+            <div class="card__compound compound">
+              <span class="compound__name">Состав:</span>
+              <ul class="compound__list">
+                <li>воски</li>
+                <li>минералы</li>
+                <li>масла</li>
+              </ul>
+            </div>
+            <div class="card__price">
+            <b class="price">Цена:</b>
+            <span class="price-number">3500 &#8381;</span>
+            </div>
+          </li>
+
+
+          <li class="products__item card">
+            <img class="card__image" src="images/gel.jpg" alt="Гель для умывания" width="290" height="235" />
+            <span class="card__category">для нормальной кожи</span>
+            <h2 class="card__name">Гель для умывания</h2>
+            <p class="card__description">Интенсивно очищает, не повреждает защитный барьер кожи.</p>
+            <div class="card__compound compound">
+              <span class="compound__name">Состав:</span>
+              <ul class="compound__list">
+                <li>минералы</li>
+                <li>витамины С, А, РР, В И Е</li>
+                <li>солнцезащитные компоненты</li>
+              </ul>
+            </div>
+            <div class="card__price">
+              <b class="price">Цена:</b>
+              <span class="price-number">1650 &#8381;</span>
+            </div>
+          </li>
+
+
+          <li class="products__item card">
+            <img class="card__image" src="images/gift_set_1.jpg" alt="Подарочный набор №1" width="290" height="235" />
+            <span class="card__category">для нормальной кожи</span>
+            <h2 class="card__name">Подарочный набор №1</h2>
+            <p class="card__description">Набор, состоящий из увлажняющего крема и маски.</p>
+            <div class="card__compound compound">
+              <span class="compound__name">Состав:</span>
+              <ul class="compound__list">
+                <li>воски</li>
+                <li>минералы</li>
+                <li>масла</li>
+              </ul>
+              </div>
+            <div class="card__price">
+              <b class="price">Цена:</b>
+              <span class="price-number">4750 &#8381;</span>
+            </div>
+          </li>
+
+
+          <li class="products__item card">
+            <img class="card__image" src="images/gift_set_2.jpg" alt="Подарочный набор №2" width="290" height="235" />
+            <span class="card__category">для нормальной кожи</span>
+            <h2 class="card__name">Подарочный набор №2</h2>
+            <p class="card__description">Весь набор средств Invisible symphony, крем, маска, мусс и гель для умывания.</p>
+            <div class="card__compound compound">
+              <span class="compound__name">Состав:</span>
+              <ul class="compound__list">
+                <li>воски</li>
+                <li>минералы</li>
+                <li>масла</li>
+              </ul>
+            </div> 
+            <div class="card__price">
+              <b class="price">Цена:</b>
+              <span class="price-number">7520 &#8381;</span>
+            </div>
+          </li>
         </ul>
-      </div> 
-      <div class="price-box">
-        <b class="price">Цена:</b>
-      <span class="price-number">2750 &#8381;</span>
-      </div>
-    </li>
-
-
-    <li class="product-card">
-      <img class="photo" src="images/mask.jpg" alt="Увлажняющая маска" width="290" height="235" />
-      <p class="skin">ДЛЯ НОРМАЛЬНОЙ КОЖИ</p>
-      <h2 class="name">Увлажняющая маска</h2>
-      <p class="description">Способствует удерживанию влаги в верхних слоях кожи.</p>
-      <div class="compound">Состав:
-        <ul class="compound">
-          <li>воски</li>
-          <li>минералы</li>
-          <li>масла</li>
-        </ul>
-      </div>
-      <div class="price-box">
-      <b class="price">Цена:</b>
-      <span class="price-number">3500 &#8381;</span>
-      </div>
-    </li>
-
-
-    <li class="product-card">
-      <img class="photo" src="images/gel.jpg" alt="Гель для умывания" width="290" height="235" />
-      <p class="skin">ДЛЯ НОРМАЛЬНОЙ КОЖИ</p>
-      <h2 class="name">Гель для умывания</h2>
-      <p class="description">Интенсивно очищает, не повреждает защитный барьер кожи.</p>
-      <div class="compound">Состав:
-        <ul class="compound">
-          <li>минералы</li>
-          <li>витамины С, А, РР, В И Е</li>
-          <li>солнцезащитные компоненты</li>
-        </ul>
-      </div>
-      <div class="price-box">
-        <b class="price">Цена:</b>
-        <span class="price-number">1650 &#8381;</span>
-      </div>
-    </li>
-
-
-    <li class="product-card">
-      <img class="photo" src="images/gift_set_1.jpg" alt="Подарочный набор №1" width="290" height="235" />
-      <p class="skin">ДЛЯ НОРМАЛЬНОЙ КОЖИ</p>
-      <h2 class="name">Подарочный набор №1</h2>
-      <p class="description">Набор, состоящий из увлажняющего крема и маски.</p>
-      <div class="compound">Состав:
-        <ul class="compound">
-          <li>воски</li>
-          <li>минералы</li>
-          <li>масла</li>
-        </ul>
-        </div>
-      <div class="price-box">
-        <b class="price">Цена:</b>
-        <span class="price-number">4750 &#8381;</span>
-      </div>
-    </li>
-
-
-    <li class="product-card">
-      <img class="photo" src="images/gift_set_2.jpg" alt="Подарочный набор №2" width="290" height="235" />
-      <p class="skin">ДЛЯ НОРМАЛЬНОЙ КОЖИ</p>
-      <h2 class="name">Подарочный набор №2</h2>
-      <p class="description">Весь набор средств Invisible symphony, крем, маска, мусс и гель для умывания.</p>
-      <div class="compound">Состав:
-        <ul class="compound">
-          <li>воски</li>
-          <li>минералы</li>
-          <li>масла</li>
-        </ul>
-      </div> 
-      <div class="price-box">
-        <b class="price">Цена:</b>
-        <span class="price-number">7520 &#8381;</span>
-      </div>
-    </li>
-  </ul>
-</body>
-</html>
+    </div> 
+      </body>
+      </html>
