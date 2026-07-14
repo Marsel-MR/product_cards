@@ -128,8 +128,7 @@
 }
 
 .products__item {
-width: 340px
-;
+width: 340px;
 }
 
 *,
@@ -137,4 +136,3 @@ width: 340px
 *::after {
   box-sizing: border-box;
 }
-
