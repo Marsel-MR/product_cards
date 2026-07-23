@@ -17,20 +17,31 @@ changeColorOneCardButton.addEventListener('click', () => {
 }) 
 
 
-//открытие сайта google.com//
-const openGoogleButton = document.querySelector('#open-google-button')
-  openGoogleButton.addEventListener('click',() => {
-  window.open ('https://google.com')
-})
+//открытие google.com
+document.addEventListener('DOMContentLoaded', () => {
+  const openGoogleButton = document.querySelector('#open-google-button');
+  
+  if (openGoogleButton) {
+    function openGoogle() {
+      const answer = confirm('Вы действительно хотите открыть Google?');
+      if (answer) {
+        window.open('https://google.com');
+      }
+    }
+    
+    openGoogleButton.addEventListener('click', openGoogle);
+  } else {
+    return;
+  }
+});
 
 
-/*выводит консоль лог
+//выводит консоль лог//
 const outputLogButton = document.querySelector('#output-console-log');
 outputLogButton.addEventListener('click', () => outputConsoleLog ('ДЗ№6'));
 function outputConsoleLog (message) {
   console.log (message);
 }
-*/
 
 /*выводит alert
 const outputLogButton = document.querySelector('#output-console-log');
