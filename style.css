@@ -25,6 +25,16 @@
   color: #515076;
 }
 
+.change-color-of-button {
+  background-color:#f7f7fa;
+  color: #515076; 
+}
+
+.change-color-of-button-active {
+  background-color: #515076;
+  color: white;
+}
+
 .product-card{
   padding: 10px;
   width: 340px;
