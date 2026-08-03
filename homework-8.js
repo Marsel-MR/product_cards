@@ -15,19 +15,19 @@ const car = {
   model: 'Granta',
   yearOfManufacture: '2019',
   color: 'brown',
-  maxSpeed: 167,
   transmissionType: 'mechanic',
-    owner: 'user'
+    owner: user
 }
 
 //5.функция с "максимальной скоростью"//
 function checkMaxSpeed (maxSpeed) {
-  if (!car.maxSpeed) {
-    car.maxSpeed = 167;
-  }
+  if (!maxSpeed) {
+    maxSpeed = 167;
+  } 
+  return maxSpeed;
 }
 
-checkMaxSpeed (car)
+car.maxSpeed = checkMaxSpeed (car.maxSpeed)
 console.log (car) 
 
 
@@ -40,11 +40,11 @@ checkLocation (user,'city')
 
 //7. массив из продуктов//
 const products = [
-  bread,
-  milk, 
-  cheese, 
-  apple, 
-  curd
+  'bread',
+  'milk', 
+  'cheese', 
+  'apple', 
+  'curd'
 ]
 
 
