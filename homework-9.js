@@ -9,11 +9,15 @@ const toyotaCars = cars.find (car => car === 'Toyota');
 console.log (toyotaCars)
 
 //функция с изменением порядка массивов//
-const newArrayInReverse = newArray.reverse ()
-console.log (newArrayInReverse)
+function reverseNumbers (newArray) {
+  return [...newArray].reverse ()
+}
+console.log (reverseNumbers([1,2,3,4,5]))
 
-const carsInReverse = cars.reverse ()
-console.log (carsInReverse)
+function reverseCars (cars) {
+  return [...cars].reverse ()
+}
+console.log (reverseCars(['Ford', 'Toyota', 'Nissan', 'Mazda']))
 
 
 import { comments } from "./comment.js";
@@ -60,4 +64,3 @@ console.log (firstArrayWithEmailsMap)
 const secondArrayWithEmailsMap = comments.map (comment => comment.email);
 const emailsArrayWithJoin = secondArrayWithEmailsMap.join (" | ")
 console.log (emailsArrayWithJoin)
-
